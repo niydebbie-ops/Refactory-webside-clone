@@ -1,0 +1,50 @@
+
+/* ===== General Style ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* ===== Header ===== */
+header {
+    background: #003366;
+    color: white;
+    padding: 20px;
+}
+
+navbar {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+}
+.container{
+  
+  font-family: 'Courier New', Courier, monospace;
+  padding-left: 0;
+  background-color: #ccc;
+}
+    
+/* ===== Hero Section ===== */
+.hero {
+    background: #0055aa;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.button {
+    background: white;
+    color: #0055aa;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+
+
+
+
+
+
